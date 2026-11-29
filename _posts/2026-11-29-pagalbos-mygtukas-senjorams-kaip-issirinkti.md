@@ -2,7 +2,7 @@
 layout: post
 title: "Pagalbos mygtukas senjorams: kaip išsirinkti"
 description: "Kaip išsirinkti pagalbos mygtuką senjorams: kam ateina įspėjimas, ar reikia išmaniojo telefono ir kuo skiriasi mygtukas, laikrodis bei namų jutikliai."
-date: 2026-11-29 10:00:00 +0200
+date: 2026-11-29 09:00:00 +0200
 slug: pagalbos-mygtukas-senjorams-kaip-issirinkti
 lang: lt
 image: /assets/img/posts/eldera-safe-kritimo-aptikimo-sos-irenginys-senjorams.webp
