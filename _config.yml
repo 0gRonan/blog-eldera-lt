@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until the first article is published.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: Blogas – patarimai ir sprendimai
+site_name: Eldera
+description: Praktiniai patarimai apie senjorų saugumą, kritimų detekciją ir priežiūrą namuose bei slaugos įstaigose.
+lang: lt
+locale: lt_LT
+theme_color: '#1a4a4f'
+url: https://blog.eldera.lt
+baseurl: ''
+main_site: https://eldera.lt
+contact_url: https://eldera.lt/#kontaktai
+privacy_url: https://eldera.lt/privatumo-politika
+legal_url: https://eldera.lt/teisine-informacija
+terms_url: https://eldera.lt/pardavimo-ir-naudojimo-salygos
+legal_entity: 0g Baltics UAB
+legal_lines:
+- 'Valdo: 0g Baltics UAB'
+- Reg. Nr. 305206975
+- PVM LT100012567112
+- A. Goštauto g. 8-358, LT-01108 Vilnius
+contact_email: contact@eldera.lt
+contact_phone: +370 606 66052
+og_image: /assets/img/og-default.png
+nav:
+- label: Sprendimai
+  url: https://eldera.lt/sprendimai
+- label: Įranga
+  url: https://eldera.lt/irenginiai
+- label: Kam skirta
+  url: https://eldera.lt/kam-skirta
+- label: Kontaktai
+  url: https://eldera.lt/#kontaktai
+t:
+  blog: Blogas
+  home: Pradžia
+  nav_label: Navigacija
+  breadcrumbs: Naršymo kelias
+  skip: Pereiti prie turinio
+  back_to_blog: Į blogą
+  read_more: Skaityti toliau
+  empty_title: Netrukus
+  empty_text: Čia netrukus pasirodys straipsniai apie senjorų saugumą, kritimo aptikimą ir priežiūrą namuose.
+  cta_title: Norite sužinoti daugiau apie Eldera?
+  cta_text: Eldera siunčia pranešimus jūsų paskirtiems artimiesiems ar priežiūros komandai — tai nėra budinti pagalbos tarnyba. Papasakokite apie savo poreikius.
+  cta_button: Susisiekti
+  footer_tagline: Išmanūs priežiūros ir e-sveikatos sprendimai senyvo amžiaus žmonėms, savivaldybėms, ligoninėms ir priežiūros įstaigoms.
+  footer_links: Nuorodos
+  footer_operator: Valdytojas
+  privacy: Privatumo politika
+  legal: Teisinė informacija
+  terms: Pardavimo ir naudojimo sąlygos
+  copyright_owner: Eldera
+  copyright: Visos teisės saugomos.
+  not_found: Puslapis nerastas.
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules
