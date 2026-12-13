@@ -1,0 +1,23 @@
+# Blogas – patarimai ir sprendimai
+
+> Praktiniai patarimai apie senjorų saugumą, kritimų detekciją ir priežiūrą namuose bei slaugos įstaigose.
+
+Language: Lietuvių (lt). Site: https://blog.eldera.lt/
+
+## English summary
+
+Eldera blog (Lithuanian) — practical advice on senior safety, fall detection and care at home and in care facilities.
+
+## Contact
+
+- Email: contact@eldera.lt
+- Phone: +37060666052
+
+## Key pages
+
+- [Blogas – patarimai ir sprendimai](https://blog.eldera.lt/): Praktiniai patarimai apie senjorų saugumą, kritimų detekciją ir priežiūrą namuose bei slaugos įstaigose.
+- [Šaldytuvas ir tėvų sveikata: ką pasako kasdieniai įpročiai | Blogas – patarimai ir sprendimai](https://blog.eldera.lt/saldytuvas-ir-tevu-sveikata/): Kaip paprastas šaldytuvo durelių jutiklis gali padėti pastebėti, kad vienam gyvenančio senjoro kasdieniai įpročiai keičiasi. Be kamerų ir be sekimo.
+- [Pagalbos mygtukas senjorams: kaip išsirinkti | Blogas – patarimai ir sprendimai](https://blog.eldera.lt/pagalbos-mygtukas-senjorams-kaip-issirinkti/): Kaip išsirinkti pagalbos mygtuką senjorams: kam ateina įspėjimas, ar reikia išmaniojo telefono ir kuo skiriasi mygtukas, laikrodis bei namų jutikliai.
+- [Kaip nuotoliniu būdu stebėti senyvus tėvus (Pilnas gidas) | Blogas – patarimai ir sprendimai](https://blog.eldera.lt/stebeti-senus-tevus-nuotoliniu-budu/): Pilnas gidas apie nuotolinį senyvų tėvų stebėjimą. Sužinokite apie jutiklius, įspėjimus ir modernias technologijas be kamerų.
+- [Kritimų detekcija senyviems žmonėms namuose (2025 gidas) | Blogas – patarimai ir sprendimai](https://blog.eldera.lt/kritimu-detekcija-senyviems-namuose/): Išsamus gidas apie kritimų detekciją senyviems žmonėms. Palyginkite jutiklius, nešiojamus įrenginius ir kameras.
+- [Slaugos namų stebėjimo sistemos: kaip pagerinti saugumą ir efektyvumą | Blogas – patarimai ir sprendimai](https://blog.eldera.lt/slaugos-namu-stebejimo-sistemos/): Sužinokite, kaip modernios stebėjimo sistemos padeda slaugos namams. Realaus laiko įspėjimai, darbuotojų palaikymas.
